@@ -1,0 +1,2 @@
+from .profile_views import StudentProfileUpdateView
+from .recommendation_views import RecommendationResultsView
